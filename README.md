@@ -179,6 +179,7 @@ Este projeto visa compilar blogs de desenvolvedores da comunidade brasileira. A 
 
 - [Tautorn](https://tautorn.com.br/) - Front-End, HTML, CSS, Javascript, CICD, Deno.
 - [TK](http://leandrotk.github.io/tk) - JavaScript, Functional Programming, Carreira, Ruby e Python.
+- [Treezy](https://treezy.com.br/) - Desenvolvimento web, automação com IA, SEO e marketing digital
 
 #### V
 
